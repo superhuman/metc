@@ -1,5 +1,8 @@
 # METC model card
 
+Paper: *METC: Multilingual Error Type Classifier for Grammatical Error Correction*
+(Findings of EACL 2027; [arXiv:2611.36312](https://arxiv.org/abs/2611.36312)).
+
 ## Model summary
 
 METC is a multilingual grammatical-error-type classifier. It receives a source

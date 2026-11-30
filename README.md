@@ -10,9 +10,8 @@ script-aware segmentation rules (see `TOKENIZER_MODIFICATIONS.md` and
 
 This repository contains the code, model metadata, prompts, taxonomy, and
 evaluation pipeline for the paper *METC: Multilingual Error Type Classifier for
-Grammatical Error Correction*. The paper will appear in *Findings of the
-Association for Computational Linguistics: EACL 2027*. A link to the published
-version and the final BibTeX entry will be added here once it is available.
+Grammatical Error Correction* (Findings of EACL 2027;
+[arXiv:2611.36312](https://arxiv.org/abs/2611.36312)).
 
 The model checkpoint and the evaluation data are published as assets of the
 [`v1.0.0` release](https://github.com/superhuman/metc/releases/tag/v1.0.0).
@@ -321,14 +320,15 @@ License 2.0, as described in Section 5 of `LICENSE`.
 
 ## Citation
 
-<!-- TODO(camera-ready): replace with the ACL Anthology entry once published. -->
-
 ```bibtex
-@inproceedings{metc-2027,
-  title     = {{METC}: Multilingual Error Type Classifier for Grammatical Error Correction},
-  author    = {Matiddi, Gabriele and Drobot, Tetiana and Omelianchuk, Kostiantyn},
-  booktitle = {Findings of the Association for Computational Linguistics: EACL 2027},
-  year      = {2027},
-  url       = {TODO}
+@inproceedings{matiddi-etal-2027-metc,
+  title         = {{METC}: Multilingual Error Type Classifier for Grammatical Error Correction},
+  author        = {Matiddi, Gabriele and Drobot, Tetiana and Omelianchuk, Kostiantyn},
+  booktitle     = {Findings of the Association for Computational Linguistics: EACL 2027},
+  year          = {2027},
+  eprint        = {2611.36312},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2611.36312}
 }
 ```
