@@ -10,7 +10,7 @@ script-aware segmentation rules (see `TOKENIZER_MODIFICATIONS.md` and
 
 This repository contains the code, model metadata, prompts, taxonomy, and
 evaluation pipeline for the paper *METC: Multilingual Error Type Classifier for
-Grammatical Error Correction* (Findings of EACL 2027;
+Grammatical Error Correction* (accepted to Findings of EACL 2027;
 [arXiv:2611.36312](https://arxiv.org/abs/2611.36312)).
 
 The model checkpoint and the evaluation data are published as assets of the
@@ -326,6 +326,7 @@ License 2.0, as described in Section 5 of `LICENSE`.
   author        = {Matiddi, Gabriele and Drobot, Tetiana and Omelianchuk, Kostiantyn},
   booktitle     = {Findings of the Association for Computational Linguistics: EACL 2027},
   year          = {2027},
+  note          = {To appear. arXiv:2611.36312},
   eprint        = {2611.36312},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CL},

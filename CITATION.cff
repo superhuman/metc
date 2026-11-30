@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use METC, please cite the paper below."
+title: "METC: Multilingual Error Type Classifier for Grammatical Error Correction"
+type: software
+authors:
+  - family-names: Matiddi
+    given-names: Gabriele
+  - family-names: Drobot
+    given-names: Tetiana
+  - family-names: Omelianchuk
+    given-names: Kostiantyn
+repository-code: "https://github.com/superhuman/metc"
+license: Apache-2.0
+version: 1.0.0
+date-released: 2026-11-26
+preferred-citation:
+  type: conference-paper
+  title: "METC: Multilingual Error Type Classifier for Grammatical Error Correction"
+  authors:
+    - family-names: Matiddi
+      given-names: Gabriele
+    - family-names: Drobot
+      given-names: Tetiana
+    - family-names: Omelianchuk
+      given-names: Kostiantyn
+  collection-title: "Findings of the Association for Computational Linguistics: EACL 2027"
+  year: 2027
+  notes: "To appear. arXiv:2611.36312"
+  url: "https://arxiv.org/abs/2611.36312"
